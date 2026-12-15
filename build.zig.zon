@@ -1,0 +1,14 @@
+.{
+    .name = .autotouch,
+    .version = "0.1.0",
+    .fingerprint = 0x98b08de54a7f2c19,
+    .minimum_zig_version = "0.14.0",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "LICENSE",
+        "README.md",
+    },
+}
